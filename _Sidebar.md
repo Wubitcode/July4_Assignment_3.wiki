@@ -1,6 +1,6 @@
-## 📘 Navigation
+## 🌐 Wiki Navigation
 
 - [🏠 Home](Home)
 - [ℹ️ About](About)
-- [❓ FAQ](FAQ)
 - [📬 Contact](Contact)
+- [❓ Frequently Asked Questions (FAQ)](FAQ)
