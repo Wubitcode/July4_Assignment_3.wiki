@@ -19,4 +19,5 @@ Many students struggle with understanding complex topics. EduBot breaks down dif
 - Quiz generator
 - Flashcard creator
 - Interactive chat interface
+
 © 2025 Sena Get. All rights reserved.
