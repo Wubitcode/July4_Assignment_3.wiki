@@ -6,13 +6,9 @@
 - Provide simple explanations
 - Help generate custom study material
 
----
-
 ## Why EduBot?
 
 Many students struggle with understanding complex topics. EduBot breaks down difficult concepts into easy-to-digest explanations using conversational AI.
-
----
 
 ## Features
 - AI-based question answering
@@ -20,4 +16,4 @@ Many students struggle with understanding complex topics. EduBot breaks down dif
 - Flashcard creator
 - Interactive chat interface
 
-© 2025 Sena Get. All rights reserved.
+© 2025 Wubitcode. All rights reserved.
