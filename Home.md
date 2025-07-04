@@ -19,3 +19,4 @@ To install EduBot locally:
 git clone https://github.com/Wubitcode/July4_Assignment_3.git
 cd July4_Assignment_3
 npm install
+© 2025 Sena Get. All rights reserved.
